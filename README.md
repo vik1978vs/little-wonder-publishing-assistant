@@ -1,2 +1,2 @@
 # little-wonder-publishing-assistant
-AI-powered book publishing assistant for Amazon KDP publishers.
+AI-powered book publishing assistant for authors, independent publishers and publishing businesses worldwide.
