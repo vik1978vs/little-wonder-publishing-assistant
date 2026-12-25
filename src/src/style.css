@@ -1,0 +1,180 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fb;
+  color: #20243a;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+header {
+  background: #172554;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.logo {
+  background: #d9b56d;
+  color: #172554;
+  font-weight: bold;
+  padding: 13px;
+  border-radius: 12px;
+}
+
+.brand h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.brand p {
+  margin: 4px 0 0;
+  color: #d5dcef;
+}
+
+.version {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #d9b56d;
+}
+
+main {
+  max-width: 950px;
+  margin: 55px auto;
+  padding: 0 22px;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #172554, #334b83);
+  color: white;
+  padding: 48px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #e6c47f;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.welcome h1 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.welcome > p:last-child {
+  color: #e0e6f4;
+  line-height: 1.6;
+}
+
+.dashboard {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(20, 30, 70, 0.06);
+}
+
+.dashboard h2 {
+  margin-top: 0;
+  font-size: 25px;
+}
+
+.dashboard > p {
+  color: #747b91;
+  margin-bottom: 28px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce0eb;
+  border-radius: 9px;
+  font-size: 15px;
+  background: #fff;
+  color: #20243a;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid #9aabdc;
+  border-color: #334b83;
+}
+
+button {
+  margin-top: 22px;
+  padding: 17px;
+  background: #172554;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #334b83;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: #747b91;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 18px;
+  }
+
+  .welcome {
+    padding: 28px;
+  }
+
+  .welcome h1 {
+    font-size: 29px;
+  }
+
+  .dashboard {
+    padding: 23px;
+  }
+
+  .version {
+    display: none;
+  }
+}
